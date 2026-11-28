@@ -1,11 +1,10 @@
 from flask import Flask, render_template, request, redirect, url_for
-from database import data  # Must upload file (if using Google Colab) !!!!!!
+from database import data  # Must upload file (if using Google Colab) [template, static, database.py]!!!!!!
 
 # Merge Sort
 def merge_sort(arr, key, reverse=False):
   # Base case: already sorted if only one item
-  if len(arr) <= 1:
-      return arr
+  if len(arr) <= 1: return arr
 
   # Split the array into two halves
   mid = len(arr) // 2
@@ -83,11 +82,10 @@ def search():
 if __name__ == "__main__":
   try:
     # Choose one to run !!!!!!
+    app.run(debug=True)  # Run python program locally
+    
     # from google.colab.output import eval_js
     # print(eval_js("google.colab.kernel.proxyPort(5000)"))
-
-    app.run(debug=True)  # Run the python program
-
-    app.run(host='0.0.0.0', port=5000)  # For Google Colab
+    # app.run(host='0.0.0.0', port=5000)  # For Google Colab
   except Exception as e:
     print("Error:", e)
