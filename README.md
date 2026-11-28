@@ -5,7 +5,7 @@
 
 ## Features
 * Search by ID, Media Name & Author Name
-* Sort by ID, Media Name & Author Name
+* Sort by ID, Media Name, Author Name & Price
 
 ## Installation Guide
 1. Run below commands in terminal (CMD):
